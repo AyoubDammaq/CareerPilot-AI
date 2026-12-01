@@ -1,5 +1,5 @@
 # Build context is the repository root: docker build -f src/CareerPilot.API/Dockerfile .
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY Directory.Build.props ./
 COPY src/CareerPilot.Domain/*.csproj src/CareerPilot.Domain/
